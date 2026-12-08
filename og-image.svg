@@ -17,7 +17,7 @@
   <text x="108" y="123" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="34" font-weight="800" fill="#fffdfa" text-anchor="middle" letter-spacing="-1">KD</text>
 
   <!-- Eyebrow label -->
-  <text x="72" y="210" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="760" fill="#2f7054" letter-spacing="2.5" text-transform="uppercase">FRONTEND DEVELOPER &amp; AI-NATIVE BUILDER</text>
+  <text x="72" y="210" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="760" fill="#2f7054" letter-spacing="2.5" text-transform="uppercase">FRONTEND LEAD · REACT &amp; TYPESCRIPT</text>
 
   <!-- Name -->
   <text x="72" y="320" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="88" font-weight="820" fill="#17211f" letter-spacing="-3">Kamil</text>
@@ -27,7 +27,7 @@
   <line x1="72" y1="452" x2="580" y2="452" stroke="#ddd7cc" stroke-width="1.5"/>
 
   <!-- Descriptor row -->
-  <text x="72" y="494" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="400" fill="#62706c">React · TypeScript · Next.js · LLM integrations · RAG · Agents</text>
+  <text x="72" y="494" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="400" fill="#62706c">Ships the tools developers keep open.</text>
 
   <!-- Location + URL row -->
   <text x="72" y="546" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="600" fill="#62706c">Warsaw, Poland</text>

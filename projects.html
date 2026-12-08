@@ -18,7 +18,7 @@
   <meta property="og:image" content="https://dzienko.dev/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Kamil Dzieniszewski - Frontend & AI-Native Developer">
+  <meta property="og:image:alt" content="Kamil Dzieniszewski - Frontend lead, React and TypeScript">
   <meta property="og:locale" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
@@ -27,7 +27,7 @@
   <meta name="twitter:title" content="Selected Work - Kamil Dzieniszewski">
   <meta name="twitter:description" content="Selected frontend, AI and community work by Kamil Dzieniszewski.">
   <meta name="twitter:image" content="https://dzienko.dev/og-image.png">
-  <meta name="twitter:image:alt" content="Kamil Dzieniszewski - Frontend & AI-Native Developer">
+  <meta name="twitter:image:alt" content="Kamil Dzieniszewski - Frontend lead, React and TypeScript">
   <link rel="stylesheet" href="site.css">
   <script defer src="https://cloud.umami.is/script.js" data-website-id="6faaedb9-c397-47cc-8526-5fbbb8944d24" data-domains="dzienko.dev"></script>
 </head>
@@ -40,8 +40,9 @@
         <a href="/">Home</a>
         <a href="projects.html" aria-current="page">Work</a>
         <a href="ai.html">AI</a>
+        <a href="stack.html">Stack</a>
         <a href="talks.html">Talks</a>
-        <a href="cv.pdf">CV</a>
+        <a href="cv.pdf" data-umami-event="cv-click" data-umami-event-page="projects">CV</a>
       </nav>
     </header>
 
@@ -80,9 +81,10 @@
           <h2>Chrome extensions</h2>
           <p class="section-intro">Small tools I built and published on the Chrome Web Store.</p>
         </div>
+        <!-- Stats rule: show a user count only at 100+. Below that, the badge says "new". -->
         <div class="grid">
           <a class="card" href="https://chromewebstore.google.com/detail/csr-vs-ssr-detector/fhiopdjeekafnhmfbcfoolhejdgjpkgg?utm_source=dzienko.dev&amp;utm_medium=referral&amp;utm_campaign=projects" data-umami-event="cws-click" data-umami-event-extension="csr-vs-ssr-detector" data-umami-event-page="projects" target="_blank" rel="noopener">
-            <span class="badge active">1 000+ users</span>
+            <span class="badge active">1,000+ users</span>
             <h3><img class="ext-icon" src="icons/csr-vs-ssr-detector.jpg" alt="" width="24" height="24">CSR vs SSR Detector</h3>
             <p>Detects whether a webpage uses Server-Side Rendering or Client-Side Rendering. Badge on icon, history, anonymous data opt-in.</p>
             <div class="tags"><span class="tag">Chrome Extension</span><span class="tag">DevTools</span><span class="tag">★ 4.7</span></div>
@@ -98,7 +100,7 @@
           </a>
 
           <a class="card" href="https://chromewebstore.google.com/detail/comment-vibe/kibcnjcipaofjlbbnjdjaobbkoajiejp?utm_source=dzienko.dev&amp;utm_medium=referral&amp;utm_campaign=projects" data-umami-event="cws-click" data-umami-event-extension="comment-vibe" data-umami-event-page="projects" target="_blank" rel="noopener">
-            <span class="badge active">13 users</span>
+            <span class="badge active">new</span>
             <h3><img class="ext-icon" src="icons/comment-vibe.jpg" alt="" width="24" height="24">Comment Vibe</h3>
             <p>Analyses the vibe of comments on a page. Detects sentiment and tone across comment sections.</p>
             <div class="tags"><span class="tag">Chrome Extension</span><span class="tag">AI</span><span class="tag">★ 5</span></div>
@@ -106,7 +108,7 @@
           </a>
 
           <a class="card" href="https://chromewebstore.google.com/detail/zureq-shopper/lgmpclicbbpjabhihbmpjdokopeiofpj?utm_source=dzienko.dev&amp;utm_medium=referral&amp;utm_campaign=projects" data-umami-event="cws-click" data-umami-event-extension="zureq-shopper" data-umami-event-page="projects" target="_blank" rel="noopener">
-            <span class="badge active">9 users</span>
+            <span class="badge active">new</span>
             <h3><img class="ext-icon" src="icons/zureq-shopper.jpg" alt="" width="24" height="24">ZUREQ Shopper</h3>
             <p>Searches 13,000+ independent shops on the ZUREQ network, compares markets and builds ready-to-pay cart links. Listed on zureq.io as an independent-developer project.</p>
             <div class="tags"><span class="tag">Chrome Extension</span><span class="tag">AI commerce</span><span class="tag">★ 5</span></div>
@@ -129,12 +131,12 @@
             </div>
           </a>
 
-          <a class="media-card" href="https://windsurf.com/refer?referral_code=b506a23128" target="_blank" rel="noopener">
-            <img src="photos/devin-ambassador.webp" alt="Devin (formerly Windsurf) Ambassador meetup" width="1600" height="1200" loading="lazy" decoding="async">
+          <a class="media-card" href="https://windsurf.com/refer?referral_code=b506a23128" data-umami-event="referral-click" data-umami-event-page="projects" target="_blank" rel="sponsored noopener">
+            <img src="photos/devin-ambassador.webp" srcset="photos/devin-ambassador-960.webp 960w, photos/devin-ambassador.webp 1600w" sizes="168px" alt="Devin (formerly Windsurf) Ambassador meetup" width="1600" height="1200" loading="lazy" decoding="async">
             <div class="media-copy">
               <span class="tagline">Developer tools</span>
               <h3>Devin Ambassador</h3>
-              <p>Formerly Windsurf. Organizing Warsaw meetups and helping developers use AI coding tools in real work.</p>
+              <p>Formerly Windsurf. Organizing Warsaw meetups and helping developers use AI coding tools in real work. Opens my referral link.</p>
             </div>
           </a>
 
@@ -162,7 +164,7 @@
 
     <footer class="footer">
       <span>dzienko.dev</span>
-      <span><a href="gallery.html">Gallery</a> · <a href="https://github.com/dzienisz" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/dzieniszewski/" target="_blank" rel="noopener">LinkedIn</a></span>
+      <span><a href="gallery.html">Gallery</a> · <a href="https://github.com/dzienisz" data-umami-event="social-click" data-umami-event-network="github" data-umami-event-page="projects" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/dzieniszewski/" data-umami-event="social-click" data-umami-event-network="linkedin" data-umami-event-page="projects" target="_blank" rel="noopener">LinkedIn</a></span>
     </footer>
   </div>
 </body>

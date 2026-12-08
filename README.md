@@ -23,6 +23,7 @@ site.css          # shared styling for supporting pages
 projects.html     # Chrome extensions, community and AI work
 talks.html        # talks, panels, podcasts, live streams
 ai.html           # AI profile and certifications
+stack.html        # daily tools, frameworks and workflow stack
 gallery.html      # photo gallery
 terminal.html     # easter egg: the old terminal portfolio
 terminal.js       # terminal logic
@@ -37,6 +38,12 @@ photos/           # large photos as WebP, small ones as JPEG
 favicon.svg
 cv.pdf
 ```
+
+## Conventions
+
+- **Extension stats:** show a user count only at 100+. Below that, show "new"/"Newest" and the rating. The weekly stats update should follow the same rule.
+- **Analytics events (Umami):** `cws-click`, `csr-demo`, `contact-click` (method: email/linkedin), `cv-click`, `social-click`, `referral-click`, `stack-click`.
+- **Social preview:** edit `og-image.svg`, then re-render `og-image.png` at 1200x630 with Inter loaded from `fonts/`.
 
 ## Running locally
 
