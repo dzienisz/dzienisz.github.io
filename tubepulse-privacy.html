@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffdfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131816" media="(prefers-color-scheme: dark)">
+  <title>Privacy Policy — TubePulse</title>
+  <meta name="description" content="Privacy policy for the TubePulse Chrome extension.">
+  <link rel="canonical" href="https://dzienko.dev/tubepulse-privacy.html">
+  <link rel="icon" type="image/svg+xml" href="/icons/tubepulse.svg">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="6faaedb9-c397-47cc-8526-5fbbb8944d24" data-domains="dzienko.dev"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="/">Kamil Dzieniszewski <span>Warsaw, Poland</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="projects.html">Work</a>
+        <a href="ai.html">AI</a>
+        <a href="stack.html">Stack</a>
+        <a href="talks.html">Talks</a>
+        <a href="cv.pdf">CV</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero hero-simple">
+        <p class="eyebrow">Privacy Policy · Updated December 2026</p>
+        <h1>TubePulse Privacy Policy</h1>
+        <p class="lead">TubePulse is built as a local-first Chrome extension. Your personal watch history never leaves your browser.</p>
+      </section>
+
+      <section class="section">
+        <div class="grid">
+          <div class="card">
+            <h3>1. Local-first data storage</h3>
+            <p>All personal viewing analytics—watched video titles, video IDs, channel names, watch duration, playback speeds, daily goals and settings—are stored strictly locally on your device using Chrome's <code>chrome.storage.local</code> API. TubePulse operates no backend tracking server and requires no account.</p>
+          </div>
+          <div class="card">
+            <h3>2. Optional dislike estimates</h3>
+            <p>When "Fetch dislike estimates (Return YouTube Dislike)" is enabled in TubePulse Settings, the background service worker sends an HTTPS GET request containing only the active YouTube <code>videoId</code> to <code>returnyoutubedislikeapi.com</code>. No cookies or user identifiers are sent, and you can turn this off anytime.</p>
+          </div>
+          <div class="card">
+            <h3>3. Permissions used</h3>
+            <p><code>storage</code> saves your stats locally. <code>sidePanel</code> powers the live companion panel. Content scripts on <code>youtube.com</code> read playback state and public video metadata. Host permission for <code>returnyoutubedislikeapi.com</code> fetches optional dislike estimates.</p>
+          </div>
+          <div class="card">
+            <h3>4. Data control &amp; deletion</h3>
+            <p>Inside TubePulse Dashboard &rarr; Settings you can export your full history as JSON, restore a backup, or erase all locally stored statistics with one click. Uninstalling TubePulse deletes all local extension storage.</p>
+          </div>
+        </div>
+        <p class="rows-more"><a href="tubepulse.html">&larr; Back to TubePulse</a></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>dzienko.dev</span>
+      <span><a href="gallery.html">Gallery</a> · <a href="https://github.com/dzienisz" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/dzieniszewski/" target="_blank" rel="noopener">LinkedIn</a></span>
+    </footer>
+  </div>
+</body>
+</html>

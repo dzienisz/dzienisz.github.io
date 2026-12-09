@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171b2b"/>
+      <stop offset="100%" stop-color="#090a0f"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="18" y1="74" x2="110" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff2e54"/>
+      <stop offset="55%" stop-color="#ff4d79"/>
+      <stop offset="100%" stop-color="#00e5ff"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff2e54" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="3"/>
+  <circle cx="64" cy="64" r="38" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+  <path d="M51 42L87 64L51 86V42Z" fill="#ff2e54" fill-opacity="0.22"/>
+  <path d="M22 68H38L47 44L58 88L70 36L81 74L90 58H106" stroke="url(#pulseGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="106" cy="58" r="4.5" fill="#00e5ff"/>
+</svg>

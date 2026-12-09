@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffdfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#131816" media="(prefers-color-scheme: dark)">
+  <title>TubePulse - YouTube Stats, Live Telemetry &amp; Wrapped</title>
+  <meta name="description" content="TubePulse for Chrome: live YouTube video health, dislike ratio, finish-time clock, playback-speed time saved, 16-week heatmap, Wrapped PNG cards and Side Panel — 100% local.">
+  <link rel="canonical" href="https://dzienko.dev/tubepulse.html">
+  <link rel="icon" type="image/svg+xml" href="/icons/tubepulse.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="TubePulse - YouTube Stats, Live Telemetry &amp; Wrapped">
+  <meta property="og:description" content="Live YouTube telemetry, dislike ratio, playback-speed time saved and local watch analytics with Wrapped PNG cards.">
+  <meta property="og:url" content="https://dzienko.dev/tubepulse.html">
+  <meta property="og:site_name" content="dzienko.dev">
+  <meta property="og:image" content="https://dzienko.dev/photos/tubepulse/dashboard.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="TubePulse analytics dashboard">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@dzienko">
+  <meta name="twitter:creator" content="@dzienko">
+  <meta name="twitter:title" content="TubePulse - YouTube Stats, Live Telemetry &amp; Wrapped">
+  <meta name="twitter:description" content="Live YouTube telemetry, dislike ratio, playback-speed time saved and local watch analytics with Wrapped PNG cards.">
+  <meta name="twitter:image" content="https://dzienko.dev/photos/tubepulse/dashboard.png">
+  <link rel="stylesheet" href="site.css">
+  <style>
+    .app-title { display: flex; align-items: center; gap: 0.75rem; }
+    .app-title img { width: 3.5rem; height: 3.5rem; border-radius: 0.85rem; }
+    .hero-media.video-box {
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+      background: var(--green-soft);
+      border-radius: var(--radius-lg);
+    }
+    .hero-media.video-box video {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-md, 12px);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      background: #090a0f;
+    }
+    .shots {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .shots figure { margin: 0; }
+    .shots img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+    }
+    .shots figcaption {
+      margin-top: 0.6rem;
+      color: var(--muted);
+      font-size: 0.875rem;
+      text-align: center;
+    }
+    .fine { color: var(--muted); font-size: 0.875rem; }
+    @media (max-width: 920px) {
+      .shots { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="6faaedb9-c397-47cc-8526-5fbbb8944d24" data-domains="dzienko.dev"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="/">Kamil Dzieniszewski <span>Warsaw, Poland</span></a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="projects.html">Work</a>
+        <a href="ai.html">AI</a>
+        <a href="stack.html">Stack</a>
+        <a href="talks.html">Talks</a>
+        <a href="cv.pdf">CV</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Free Chrome extension · Manifest V3</p>
+          <h1 class="app-title"><img src="icons/tubepulse.svg" alt="" width="56" height="56">TubePulse</h1>
+          <p class="lead">Live YouTube video telemetry, dislike ratios, playback-speed time saved and personal watch analytics with shareable Wrapped PNG cards — 100% local.</p>
+          <div class="actions">
+            <a class="button" href="https://chromewebstore.google.com/detail/tubepulse/hmafjlkbcklombchdmciohhcfkpmbeon?utm_source=dzienko.dev&amp;utm_medium=referral&amp;utm_campaign=tubepulse" data-umami-event="cws-click" data-umami-event-extension="tubepulse" data-umami-event-page="tubepulse" target="_blank" rel="noopener">Add to Chrome</a>
+            <a class="button secondary" href="#promo">Watch promo</a>
+          </div>
+          <p class="fine">Free Chrome extension (Manifest V3). In English and Polish. Zero API keys; watch history stays locally in your browser.</p>
+        </div>
+        <div class="hero-media video-box" id="promo">
+          <video controls playsinline preload="metadata" poster="photos/tubepulse/dashboard.png">
+            <source src="photos/tubepulse/promo.mp4" type="video/mp4">
+          </video>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <div class="section-head">
+          <h2>What it does</h2>
+          <p class="section-intro">Creator-grade video intelligence meets personal watch-time analytics in one extension.</p>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>⚡ Live on-page overlay</h3>
+            <p>Clean Shadow DOM telemetry card injected right beside YouTube videos without breaking layout or stealing focus.</p>
+          </div>
+          <div class="card">
+            <h3>⏱️ Finish time &amp; speed savings</h3>
+            <p>Shows exact clock finish time (<code>Finishes at HH:MM</code>), 1-click <code>1x–2x</code> speed pills and cumulative time saved.</p>
+          </div>
+          <div class="card">
+            <h3>📊 Video health &amp; dislike ratio</h3>
+            <p>Instant <code>S+</code> to <code>C</code> health grade, engagement rate, views/day velocity and optional Return YouTube Dislike approval bar.</p>
+          </div>
+          <div class="card">
+            <h3>🔥 Heatmap &amp; chronotype</h3>
+            <p>16-week activity heatmap, 24-hour watching chronotype, Long-form vs Shorts split, streaks and Continue Watching resume links.</p>
+          </div>
+          <div class="card">
+            <h3>🎨 Wrapped PNG studio</h3>
+            <p>Generates 1080×1350 TubePulse Wrapped summary cards locally as PNG images, plus full JSON backup export and import.</p>
+          </div>
+          <div class="card">
+            <h3>🧩 Chrome Side Panel</h3>
+            <p>Docked Live and Today companion tabs alongside YouTube, modularly prepared for future TubePulse Lounge rooms.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <h2>How it looks</h2>
+        </div>
+        <div class="shots">
+          <figure><img src="photos/tubepulse/dashboard.png" alt="TubePulse analytics dashboard with 16-week heatmap and chronotype" width="1280" height="800" loading="lazy" decoding="async"><figcaption>Analytics Dashboard</figcaption></figure>
+          <figure><img src="photos/tubepulse/overlay.png" alt="TubePulse Shadow DOM overlay on a YouTube watch page" width="1280" height="800" loading="lazy" decoding="async"><figcaption>On-Page Telemetry Overlay</figcaption></figure>
+          <figure><img src="photos/tubepulse/wrapped.png" alt="TubePulse Wrapped PNG card studio and Chrome Side Panel" width="1280" height="800" loading="lazy" decoding="async"><figcaption>Wrapped Card &amp; Side Panel</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="callout">
+          <div>
+            <h2>Try it</h2>
+            <p>Runs 100% locally in Chrome with zero analytics servers and zero API keys. Export or clear your watch history anytime.</p>
+          </div>
+          <div class="actions">
+            <a class="button" href="https://chromewebstore.google.com/detail/tubepulse/hmafjlkbcklombchdmciohhcfkpmbeon?utm_source=dzienko.dev&amp;utm_medium=referral&amp;utm_campaign=tubepulse" data-umami-event="cws-click" data-umami-event-extension="tubepulse" data-umami-event-page="tubepulse" target="_blank" rel="noopener">Add to Chrome</a>
+          </div>
+        </div>
+        <p class="fine"><a href="tubepulse-privacy.html">Privacy policy</a></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>dzienko.dev</span>
+      <span><a href="gallery.html">Gallery</a> · <a href="https://github.com/dzienisz" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/dzieniszewski/" target="_blank" rel="noopener">LinkedIn</a></span>
+    </footer>
+  </div>
+</body>
+</html>
