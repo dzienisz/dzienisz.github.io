@@ -42,7 +42,7 @@ cv.pdf
 ## Conventions
 
 - **Extension stats:** show a user count only at 100+. Below that, show "new"/"Newest" and the rating. The weekly stats update should follow the same rule.
-- **Analytics events (Umami):** `cws-click`, `csr-demo`, `contact-click` (method: email/linkedin), `cv-click`, `social-click`, `referral-click`, `stack-click`.
+- **Analytics events (Umami):** `cws-click`, `csr-demo`, `contact-click` (method: email/linkedin), `cv-click`, `social-click`, `referral-click`, `stack-click`, `zielone-sciezki-click`.
 - **Social preview:** edit `og-image.svg`, then re-render `og-image.png` at 1200x630 with Inter loaded from `fonts/`.
 
 ## Running locally
