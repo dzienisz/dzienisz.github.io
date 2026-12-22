@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {
   THEMES, FORTUNES, SIMPLE_ALIASES, TYPOS, FS, FS_FILES, KNOWN, HINTS, COMMANDS,
   esc, normalizeCmd, detectTypo, tabComplete, resolveTheme, resolveCd, resolveCat,
-} from './terminal.js';
+} from './public/terminal.js';
 
 // ── esc ───────────────────────────────────────────────────────────
 describe('esc()', () => {

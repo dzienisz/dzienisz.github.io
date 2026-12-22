@@ -1,7 +1,7 @@
 /* Self-hosted variable fonts (OFL, see fonts/*-OFL.txt), subset to Latin + Latin Extended-A */
 @font-face {
   font-family: "Bricolage Grotesque";
-  src: url("fonts/BricolageGrotesque-latin.woff2") format("woff2");
+  src: url("/fonts/BricolageGrotesque-latin.woff2") format("woff2");
   font-style: normal;
   font-weight: 600 800;
   font-stretch: 75% 100%;
@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: Inter;
-  src: url("fonts/InterVariable-latin.woff2") format("woff2");
+  src: url("/fonts/InterVariable-latin.woff2") format("woff2");
   font-style: normal;
   font-weight: 400 700;
   font-display: swap;
