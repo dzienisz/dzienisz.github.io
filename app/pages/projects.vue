@@ -159,29 +159,6 @@ usePageSeo({
         <span class="link-row">Chrome Web Store</span>
       </a>
 
-      <a
-        class="card"
-        href="https://chromewebstore.google.com/detail/zureq-shopper/lgmpclicbbpjabhihbmpjdokopeiofpj?utm_source=dzienko.dev&utm_medium=referral&utm_campaign=projects"
-        data-umami-event="cws-click"
-        data-umami-event-extension="zureq-shopper"
-        data-umami-event-page="projects"
-        target="_blank"
-        rel="noopener"
-      >
-        <span class="badge active">new</span>
-        <h3>
-          <img class="ext-icon" src="/icons/zureq-shopper.jpg" alt="" width="24" height="24">
-          ZUREQ Shopper
-        </h3>
-        <p>Searches 13,000+ independent shops on the ZUREQ network, compares markets and builds ready-to-pay cart links. Listed on zureq.io as an independent-developer project.</p>
-        <div class="tags">
-          <span class="tag">Chrome Extension</span>
-          <span class="tag">AI commerce</span>
-          <span class="tag">★ 5</span>
-        </div>
-        <span class="link-row">Chrome Web Store</span>
-      </a>
-
       <NuxtLink
         class="card"
         to="/tubepulse"

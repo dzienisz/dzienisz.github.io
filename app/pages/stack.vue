@@ -188,6 +188,29 @@ usePageSeo({
 
         <a
           class="stack-item"
+          href="https://vercel.com"
+          data-umami-event="stack-click"
+          data-umami-event-tool="vercel"
+          target="_blank"
+          rel="noopener"
+        >
+          <span class="stack-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none">
+              <polygon points="12,4 21,19.5 3,19.5" fill="#111111" />
+            </svg>
+          </span>
+          <div class="stack-copy">
+            <div class="stack-title">
+              <h3>Vercel</h3>
+              <span class="stack-tag">Used on this site</span>
+            </div>
+            <p>Zero-friction deployments, preview URLs and edge caching for dzienko.dev, Żabkomapka and Zielone ścieżki.</p>
+          </div>
+          <span class="stack-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+
+        <a
+          class="stack-item"
           href="https://supabase.com"
           data-umami-event="stack-click"
           data-umami-event-tool="supabase"

@@ -59,17 +59,17 @@ usePageSeo({
 
       <article class="photo-card">
         <img src="/photos/daftcode-presentation.jpeg" alt="Daftcode presentation" width="480" height="319" loading="lazy" decoding="async">
-        <div class="caption"><strong>Daftcode presentation</strong><span>Talk</span></div>
+        <div class="caption"><strong>Daftcode presentation</strong><span>Daft Academy &amp; product talks / 2018–2019</span></div>
       </article>
 
       <article class="photo-card">
         <img src="/photos/robot-kichero.webp" alt="Kichero minisumo robot" width="1600" height="1200" loading="lazy" decoding="async">
-        <div class="caption"><strong>Kichero</strong><span>Minisumo robot / 2009</span></div>
+        <div class="caption"><strong>Kichero</strong><span>Autonomous minisumo robot built by hand / 2009</span></div>
       </article>
 
       <article class="photo-card">
         <img src="/photos/steve-wozniak.webp" alt="Meeting Steve Wozniak" width="1170" height="1560" loading="lazy" decoding="async">
-        <div class="caption"><strong>Meeting Steve Wozniak</strong><span>Warsaw</span></div>
+        <div class="caption"><strong>Meeting Steve Wozniak</strong><span>Apple co-founder visit in Warsaw</span></div>
       </article>
     </div>
   </section>
