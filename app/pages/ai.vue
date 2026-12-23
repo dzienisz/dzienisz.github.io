@@ -40,9 +40,9 @@ usePageSeo({
       </article>
 
       <article class="card">
-        <span class="badge soon">in progress</span>
+        <span class="badge active">completed</span>
         <h3>AI Devs 4</h3>
-        <p>Going deeper into agents, evaluation and production-minded AI workflows.</p>
+        <p>Agents, evaluation and production-minded AI workflows — completing all three editions (2, 3 and 4).</p>
         <div class="tags">
           <span class="tag">Agents</span>
           <span class="tag">Evaluation</span>
@@ -62,10 +62,52 @@ usePageSeo({
   </section>
 
   <section class="section">
+    <div class="section-head">
+      <h2>Shipped with AI</h2>
+      <p class="section-intro">Concrete results from team workflows and public products.</p>
+    </div>
+    <ul class="rows">
+      <li>
+        <span class="when">Teams</span>
+        <div>
+          <h3>2× feature delivery speed at Playsmart.io</h3>
+          <p>Introduced Cursor, Claude (Sonnet &amp; Opus) and CodeRabbit into daily frontend delivery across two Nordic platforms.</p>
+        </div>
+        <span class="where">Workflow</span>
+      </li>
+      <li>
+        <span class="when">Product</span>
+        <div>
+          <h3><NuxtLink to="/zureq-shopper">ZUREQ Shopper</NuxtLink></h3>
+          <p>Natural-language search across 13,000+ independent online shops on iPhone, Chrome and Firefox.</p>
+        </div>
+        <span class="where">AI commerce</span>
+      </li>
+      <li>
+        <span class="when">Extension</span>
+        <div>
+          <h3>
+            <a
+              href="https://chromewebstore.google.com/detail/comment-vibe/kibcnjcipaofjlbbnjdjaobbkoajiejp?utm_source=dzienko.dev&utm_medium=referral&utm_campaign=ai"
+              data-umami-event="cws-click"
+              data-umami-event-extension="comment-vibe"
+              data-umami-event-page="ai"
+              target="_blank"
+              rel="noopener"
+            >Comment Vibe</a>
+          </h3>
+          <p>Chrome extension that reads sentiment and tone across comment sections using an LLM.</p>
+        </div>
+        <span class="where">★ 5.0</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section">
     <div class="callout">
       <div>
-        <h2>What I build with AI</h2>
-        <p>Product features backed by OpenAI, Anthropic and Gemini; RAG pipelines; agent workflows; internal tools; and faster frontend iteration loops.</p>
+        <h2>Bringing AI workflows to your team?</h2>
+        <p>Product features backed by OpenAI, Anthropic and Gemini; RAG pipelines; agent workflows; and pragmatic AI-assisted engineering habits.</p>
       </div>
       <a
         class="button"

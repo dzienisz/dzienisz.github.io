@@ -35,9 +35,9 @@ const personJsonLd = JSON.stringify({
 usePageSeo({
   title: 'Kamil Dzieniszewski - Frontend Lead, React & TypeScript',
   description:
-    'Frontend lead in Warsaw. I lead React and TypeScript teams, build LLM features into products and publish Chrome extensions used by over a thousand people.',
+    'Frontend lead in Warsaw with 12+ years of experience. I lead React and TypeScript teams, build LLM features into products and publish Chrome extensions used by 1,400+ people.',
   ogDescription:
-    'Frontend lead who ships the tools developers keep open. React, TypeScript, LLM features and Chrome extensions with 1,000+ users.',
+    'Frontend lead who ships the tools developers keep open. 12+ years in React & TypeScript, AI-native workflows and Chrome extensions with 1,400+ users.',
   path: '/',
   ogType: 'profile',
   robots: 'index, follow',
@@ -65,7 +65,7 @@ usePageSeo({
     <div>
       <h1>Frontend lead who ships the tools developers keep open.</h1>
       <p class="lead">
-        I lead React and TypeScript teams in Warsaw, build LLM features into products, and publish Chrome extensions with over a thousand users. I also co-organize meet.js.
+        12+ years leading React and TypeScript teams in Warsaw, building AI-native workflows into products, and shipping Chrome extensions used by 1,400+ people. I also co-organize meet.js.
       </p>
       <div class="actions">
         <a
@@ -166,22 +166,19 @@ usePageSeo({
         <div class="ext-stats">New, rated <strong>5.0</strong></div>
       </a>
 
-      <a
+      <NuxtLink
         class="ext"
-        href="https://chromewebstore.google.com/detail/zureq-shopper/lgmpclicbbpjabhihbmpjdokopeiofpj?utm_source=dzienko.dev&utm_medium=referral&utm_campaign=home"
-        data-umami-event="cws-click"
-        data-umami-event-extension="zureq-shopper"
+        to="/zureq-shopper"
+        data-umami-event="zureq-shopper-page"
         data-umami-event-page="home"
-        target="_blank"
-        rel="noopener"
       >
         <h3>
           <img class="ext-icon" src="/icons/zureq-shopper.jpg" alt="" width="24" height="24">
           ZUREQ Shopper
         </h3>
-        <p>Searches 13,000+ independent shops on the ZUREQ network, compares markets and builds ready-to-pay cart links. Listed on zureq.io as an independent-developer project.</p>
-        <div class="ext-stats">New, rated <strong>5.0</strong></div>
-      </a>
+        <p>Searches 13,000+ independent shops in your own words, checks live prices and builds checkout links.</p>
+        <div class="ext-stats">iPhone, Chrome &amp; Firefox · rated <strong>5.0</strong></div>
+      </NuxtLink>
 
       <NuxtLink
         class="ext"
@@ -197,6 +194,50 @@ usePageSeo({
         <div class="ext-stats"><strong>Newest</strong> · Chrome MV3</div>
       </NuxtLink>
     </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Selected roles</h2>
+      <p class="section-intro">12+ years shipping web products and leading frontend teams.</p>
+    </div>
+    <ul class="rows">
+      <li>
+        <span class="when">2025–26</span>
+        <div>
+          <h3>Lead Frontend Developer</h3>
+          <p>Architected two Nordic iGaming platforms (spinni.com, pelaanyt.com) and pioneered AI-native workflows that doubled feature delivery speed.</p>
+        </div>
+        <span class="where">Playsmart.io</span>
+      </li>
+      <li>
+        <span class="when">2025</span>
+        <div>
+          <h3>Developer Advocate</h3>
+          <p>Redesigned developer docs and iOS/Android SDK guides, cutting support tickets by 60%, and migrated community support to Discord.</p>
+        </div>
+        <span class="where">Tolgee.io</span>
+      </li>
+      <li>
+        <span class="when">2022–23</span>
+        <div>
+          <h3>Senior Frontend Developer</h3>
+          <p>Built microfrontend architecture (Single-Spa), custom SSO and localization for a clinical-trial SaaS platform used by global pharma.</p>
+        </div>
+        <span class="where">Teckro</span>
+      </li>
+      <li>
+        <span class="when">2019–22</span>
+        <div>
+          <h3>Frontend Chapter Lead</h3>
+          <p>Led a 15+ engineer frontend organization across product teams building digital banking and ETF investment apps for Aion Bank.</p>
+        </div>
+        <span class="where">Vodeno</span>
+      </li>
+    </ul>
+    <p class="rows-more">
+      <a href="/cv.pdf" data-umami-event="cv-click" data-umami-event-page="home">Full CV (PDF)</a>
+    </p>
   </section>
 
   <section class="section">
@@ -236,7 +277,7 @@ usePageSeo({
         <span class="when">Now</span>
         <div>
           <h3><NuxtLink to="/ai">AI Devs, RAG and agents</NuxtLink></h3>
-          <p>Completed AI Devs 2 and 3, working through AI Devs 4.</p>
+          <p>Completed AI Devs 2, 3 and 4 — LLM APIs, retrieval, agents and evaluation.</p>
         </div>
         <span class="where">Course</span>
       </li>
@@ -284,7 +325,7 @@ usePageSeo({
     <div class="callout">
       <div>
         <h2>Hiring a frontend lead?</h2>
-        <p>Product engineering and AI features where the interface matters as much as the model behind it.</p>
+        <p>Open to Lead/Staff Frontend roles, AI-native workflow consulting and speaking — where the interface matters as much as the model behind it.</p>
       </div>
       <div class="callout-actions">
         <a
