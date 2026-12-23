@@ -1,6 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  compatibilityDate: '2025-07-15',
+  compatibilityDate: '2026-12-22',
   devtools: { enabled: true },
 
   css: ['~/assets/css/site.css'],
@@ -49,6 +49,19 @@ export default defineNuxtConfig({
   },
 
   routeRules: {
+    // Prerender all static portfolio pages for instant edge CDN delivery
+    '/': { prerender: true },
+    '/projects': { prerender: true },
+    '/ai': { prerender: true },
+    '/stack': { prerender: true },
+    '/talks': { prerender: true },
+    '/gallery': { prerender: true },
+    '/tubepulse': { prerender: true },
+    '/tubepulse-privacy': { prerender: true },
+    '/zabkomapka': { prerender: true },
+    '/zureq-shopper': { prerender: true },
+    '/donut': { prerender: true },
+
     // Permanent redirects from legacy GitHub Pages .html URLs to clean Nuxt routes
     '/projects.html': { redirect: { to: '/projects', statusCode: 301 } },
     '/ai.html': { redirect: { to: '/ai', statusCode: 301 } },
