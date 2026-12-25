@@ -8,7 +8,7 @@
     "generate": "nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "test": "node --test terminal.test.js"
+    "test": "node --test terminal.test.js zappsy.test.js"
   },
   "dependencies": {
     "nuxt": "^4.7.1",

@@ -59,6 +59,7 @@ export default defineNuxtConfig({
     '/tubepulse': { prerender: true },
     '/tubepulse-privacy': { prerender: true },
     '/zabkomapka': { prerender: true },
+    '/zappsy': { prerender: true },
     '/zureq-shopper': { prerender: true },
     '/donut': { prerender: true },
 

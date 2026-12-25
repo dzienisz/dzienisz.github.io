@@ -2,7 +2,7 @@
 const route = useRoute()
 
 const skipLabel = computed(() =>
-  route.path === '/zabkomapka' ? 'Przejdź do treści' : 'Skip to content',
+  ['/zabkomapka', '/zappsy'].includes(route.path) ? 'Przejdź do treści' : 'Skip to content',
 )
 </script>
 
